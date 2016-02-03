@@ -3,7 +3,7 @@
 ## Elevator Pitch
 V1 Sidekick is your best pal when working with VersionOne. It provides access to all your favorite features of VersionOne; on the go!
 
-## What is the story I am telling?
+## What story am I telling?
 
 Meet John. John is a developer and uses VersionOne to help him deliver quality software. John spends most of his time at work on his computer; developing awesome features that his end-users love! Fairly often, John spends time doing other things to help deliver value; stand-ups, sprint planning and retrospectives to name a few. Inevitably all of these require some form on interaction with VersionOne and John finds that bringing his laptop is often impractical. What is John to do?
 
